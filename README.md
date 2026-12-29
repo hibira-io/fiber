@@ -9,7 +9,7 @@ context, so whatever your auth middleware stored there is at hand.
 go get github.com/hibira-io/fiber
 ```
 
-Go 1.25 or later. The core client is
+Go 1.26 or later. The core client is
 [`github.com/hibira-io/go`](https://github.com/hibira-io/go); this module adds only the Fiber glue.
 
 ```go
@@ -83,4 +83,4 @@ MIT
 
 ## 中文摘要
 
-Fiber v3 專用模組：頻道授權、使用者登入、webhook、Approvals callback 與等候室 middleware，callback 拿到 `fiber.Ctx`。需要 Go 1.25 以上。Fiber v2 請用核心模組的 `net/http` handler 搭配 `adaptor.HTTPHandler`。
+Fiber v3 專用模組：頻道授權、使用者登入、webhook、Approvals callback 與等候室 middleware，callback 拿到 `fiber.Ctx`。需要 Go 1.26 以上。Fiber v2 請用核心模組的 `net/http` handler 搭配 `adaptor.HTTPHandler`。
